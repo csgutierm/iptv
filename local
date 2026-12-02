@@ -1,6 +1,10 @@
 `#EXTM3U
 #EXTINF:-1 tvg-id="VClassicTV.cl" tvg-logo="/WIACJSy.png" group-title="Music",V Classic TV (1080p)
 https://5eaccbab48461.streamlock.net:1936/8264/8264/chunklist_w1593034903.m3u8
+#EXTINF:-1 tvg-id="VClassicTVTropical.cl" tvg-logo="/WIACJSy.png" group-title="Music",V Classic TV Tropical (1080p)
+https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w1886200519.m3u8
+#EXTINF:-1 tvg-id="VClassicTVLatino.cl" tvg-logo="/WIACJSy.png" group-title="Music",V Classic TV Latino (1080p)
+https://5eaccbab48461.streamlock.net:1936/8260/8260/chunklist_w1455611680.m3u8
 #EXTINF:-1 tvg-id="13Humor.cl" tvg-logo="/KvMuTzN.png" group-title="Comedy",13 Humor (1080p)
 https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
 #EXTINF:-1 tvg-id="13T.cl" tvg-logo="/Agtfbfi.png" group-title="Series",13 Teleseries (720p)
