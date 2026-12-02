@@ -117,8 +117,6 @@ https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3
 https://cl-v1-c-e-aa1.cdn.mdstrm.com/live-stream/533adcc949386ce765657d7c/publish/media_2500.m3u8?aid=51c2f628b440bd797900051f&pid=1Ta06UY626jsium9bijEWr7R15XWNtTs&sid=soPC7WKDtmkXJR95pedydQEzYeP2n0Yy&uid=1faCOPTEXZ3EQ2WhHMtheQ6oxEIsCXJC&es=cl-v1-c-e-aa1.cdn.mdstrm.com&ote=1740900119402&ot=f7CQYF8DXeZ9Juc2GPTD4w&proto=https&pz=cl
 #EXTINF:-1 tvg-id="TVSenado.cl" tvg-logo="/CNUZ6ig.png" group-title="Undefined",TV Senado (360p)
 https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPlus.cl" tvg-logo="/TV-plus.png" group-title="Undefined",TV+ (720p) [Geo-blocked]
-https://mdstrm.com/live-stream-playlist/5c0e8b19e4c87f3f2d3e6a59.m3u8
 #EXTINF:-1 tvg-id="TVU.cl" tvg-logo="/Logo-tvu.png" group-title="General",TVU Concepción (1080p)
 https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ULosLagosTV.cl" tvg-logo="/HxUZseV.png" group-title="Undefined",U Los Lagos TV (1080p) [Not 24/7]
